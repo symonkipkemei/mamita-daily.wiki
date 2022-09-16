@@ -15,18 +15,19 @@ similarities .These clusters are :
 4. Businesses
 5. Expenditure (Salary + Budget)
 
-# The account
 
 This can be broken down to the following parameters
-## Account parameters (created once)
+### Account parameters (created once)
  1. Name of Account
  2. Type of account
 
-## Input parameters (Transaction inputs)
+### Input parameters (Transaction inputs)
+These parameters should be created as functions 
  1. Date of transaction
  2. Money in or money out
  3. Description of transaction (particulars)
  4. Amount
  5. Balance
+ 6. Time stamp
 
 
